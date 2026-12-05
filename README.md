@@ -23,3 +23,6 @@ Tournois, classes, séance du jour, évaluations : enregistrés dans le navigate
 - `outils.html` (ancien nom `tennis-de-table-old.html`, qui redirige ici) : la page outils, contenu inchangé. Tous les outils y restent (bouton « Préparer ») : c'est là qu'on marque la séance du jour.
 - `tennis-de-table-donnees.js` : séances, schémas et échauffements, partagés par les deux pages.
 - `polices/` : polices embarquées pour le hors ligne (licence SIL OFL).
+
+## Partenaire en Or (05/12/2026)
+Outils → Pendant le cours → **Partenaire en Or** (`partenaire-or.html`, pas fabriqué par l'atelier) : niveaux à projeter, règles, chrono, fiche à imprimer. Niveaux dans `eps-or.js` (identique dans les applis élève et prof).
